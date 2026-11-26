@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación - La Segunda Guerra Mundial</title>
+  <link rel="icon" type="image/png" href="polonia.png">
+  <link rel="stylesheet" type="text/css" href="estilos.css">
+  <style>
+    body { font-family: "Nunito", "Segoe UI", Arial, sans-serif; background: linear-gradient(180deg, #ede7ff 0%, #ffffff 100%); background-attachment: fixed; color: #4b4560; max-width: 1100px; margin: 0 auto; padding: 0 20px 30px; }
+    ::selection { background-color: #ec4899; color: #ffffff; }
+    .barra { display: flex; justify-content: space-between; align-items: center; background: #ffffff; padding: 10px 24px; border-radius: 0 0 18px 18px; box-shadow: 0 3px 12px rgba(109,40,217,0.15); }
+    .barra .marca { font-weight: bold; color: #4c1d95; font-size: 18px; }
+    .barra .marca::before { content: "✿ "; color: #d946ef; }
+    .barra a { color: #3f3a52; text-decoration: none; font-size: 14px; padding: 7px 14px; border-radius: 20px; margin-left: 4px; }
+    .barra a:hover { background: #fbcfe8; }
+    .barra a.activo { background: #d946ef; color: #ffffff; box-shadow: 0 0 8px rgba(168,85,247,0.7); }
+    .tarjeta-p { background: #f6f1ff; border: 1px solid #e4d9fb; border-radius: 20px; padding: 18px 26px; margin: 20px 0; box-shadow: 0 4px 14px rgba(109,40,217,0.12); }
+    .cabecera { display: flex; align-items: center; justify-content: space-between; text-align: center; }
+    .cabecera img { width: 130px; height: auto; }
+    .cabecera h1 { background: none; border: none; box-shadow: none; text-shadow: none; color: #4338ca; font-size: 30px; padding: 0; margin: 0; }
+    .cabecera h3 { color: #555555; font-weight: normal; border-left: 5px solid #e11d48; padding-left: 10px; display: inline-block; margin: 10px 0 0; }
+    .columnas { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+    .tarjeta-p h2 { color: #4c1d95; border: none; border-left: 5px solid #e11d48; padding: 0 0 0 10px; font-size: 20px; }
+    .tarjeta-p p { color: #6b6680; font-size: 15px; text-align: justify; }
+    .indice-lista { list-style: none; padding: 0; margin: 0; }
+    .indice-lista li { background: linear-gradient(90deg, #fce7f3, #fff1f2); border-left: 5px solid #9f1239; border-radius: 10px; margin-bottom: 8px; padding: 10px 14px; font-size: 15px; }
+    .indice-lista a { color: #6b6680; text-decoration: none; }
+    .indice-lista a:hover { color: #e11d48; }
+    .datos { background: linear-gradient(135deg, #fce7f3, #ffedd5); border-radius: 14px; padding: 8px 16px; }
+    .datos p { font-size: 14px; text-align: left; margin: 8px 0; }
+    .datos b { color: #3f3a52; }
+    .botones a { display: block; color: #ffffff; font-weight: bold; text-decoration: none; padding: 12px 16px; margin-bottom: 10px; border-radius: 14px; box-shadow: 0 3px 8px rgba(0,0,0,0.2); }
+    .botones a::after { content: " ↗"; }
+    .b1 { background: #f87171; }
+    .b2 { background: #a855f7; }
+    .b3 { background: #38bdf8; }
+    .b4 { background: #4ade80; }
+    @media (max-width: 800px) { .columnas { grid-template-columns: 1fr; } .barra { flex-direction: column; } }
+  </style>
+</head>
+<body>
+  <nav class="barra">
+    <span class="marca">La Segunda Guerra Mundial</span>
+    <div>
+      <a class="activo" href="Presentacion.html">Presentación</a>
+      <a href="Principal/Principal.html" target="_blank">Principal</a>
+      <a href="Contenido1/Contenido1.html" target="_blank">Causas</a>
+      <a href="Contenido2/Contenido2.html" target="_blank">Desarrollo</a>
+      <a href="Contenido3/Contenido3.html" target="_blank">Holocausto</a>
+      <a href="Fuentes/Fuentes.html" target="_blank">Fuentes</a>
+    </div>
+  </nav>
+  <header class="tarjeta-p cabecera">
+    <img src="Logo de la UNAP-general.png" alt="Logo de la UNAP" style="width:240px; height:auto;">
+    <div>
+      <h1>Universidad Nacional de la Amazonía Peruana</h1>
+      <h3>Facultad de Ingeniería de Sistemas e Informática</h3>
+    </div>
+    <img src="Logo de la FISI-General.png" alt="Logo de la FISI">
+  </header>
+  <div class="columnas">
+    <main>
+      <section class="tarjeta-p">
+        <h2>Bienvenida</h2>
+        <p>Bienvenidos al portal temático sobre La Segunda Guerra Mundial. En este sitio web encontrarán información sobre el conflicto más grande del siglo XX: sus causas y antecedentes, el desarrollo de la guerra, el Holocausto y sus consecuencias, además de la sección de fuentes bibliográficas.</p>
+      </section>
+      <section class="tarjeta-p">
+        <h2>Índice general</h2>
+        <ul class="indice-lista">
+          <li><a href="Principal/Principal.html" target="_blank">La Segunda Guerra Mundial (Página principal)</a></li>
+          <li><a href="Contenido1/Contenido1.html" target="_blank">Causas y antecedentes</a></li>
+          <li><a href="Contenido2/Contenido2.html" target="_blank">Desarrollo de la guerra</a></li>
+          <li><a href="Contenido3/Contenido3.html" target="_blank">Holocausto y consecuencias</a></li>
+          <li><a href="Fuentes/Fuentes.html" target="_blank">Fuentes bibliográficas</a></li>
+        </ul>
+      </section>
+    </main>
+    <aside>
+      <section class="tarjeta-p">
+        <h2>Datos informativos</h2>
+        <div class="datos">
+          <p><b>Curso:</b> Informática II</p>
+          <p><b>Docente:</b> Ing. Luis Honorato Pita Astengo, Msc.</p>
+          <p><b>Tema:</b> La Segunda Guerra Mundial</p>
+          <p><b>Estudiante:</b> Jose Enrique Licas Zevallos</p>
+          <p><b>Ciclo:</b> 2026-II</p>
+        </div>
+      </section>
+      <section class="tarjeta-p botones">
+        <h2>Las secciones del sitio</h2>
+        <a class="b1" href="Contenido1/Contenido1.html" target="_blank">Causas y antecedentes</a>
+        <a class="b2" href="Contenido2/Contenido2.html" target="_blank">Desarrollo de la guerra</a>
+        <a class="b3" href="Contenido3/Contenido3.html" target="_blank">Holocausto y consecuencias</a>
+        <a class="b4" href="Fuentes/Fuentes.html" target="_blank">Fuentes bibliográficas</a>
+      </section>
+    </aside>
+  </div>
+</body>
+</html>
+
+
+

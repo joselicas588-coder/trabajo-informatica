@@ -1,0 +1,64 @@
+/* Estilos del bloque <style> de Contenido1.html */
+body {
+  background: linear-gradient(160deg, #accfcd 0%, #b2b2ca 55%, #cfc4df 100%);
+  background-attachment: fixed;
+}
+::selection {
+  background-color: blue;
+  color: #0b1020;
+}
+.tarjeta:not(.destacado) > h2 + p::first-letter {
+  float: left;
+  font-size: 2.6em;
+  line-height: 1;
+  font-weight: bold;
+  color: blue;
+  margin-right: 8px;
+}
+.tarjeta:not(.destacado) > h2 + p::first-line {
+  color: blue;
+  font-weight: 600;
+}
+a[target="_blank"]::after {
+  content: " ↗";
+  font-size: 14px;
+}
+figcaption::before {
+  content: "« ";
+  color: blue;
+  font-weight: bold;
+}
+figcaption::after {
+  content: " »";
+  color: blue;
+  font-weight: bold;
+}
+.multimedia::before {
+  content: "▸ Reproducir";
+  display: block;
+  color: blue;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.referencias li::marker {
+  color: #5eead4;
+  font-weight: bold;
+}
+.referencias a::after {
+  content: " ↗";
+  font-size: 14px;
+  color: blue;
+}
+
+/* Estilos en línea (style="...") convertidos a reglas */
+.navegacion img[alt="Presentacion."],
+body > a > img[alt="Presentacion."] {
+  position: fixed;
+  top: 0px;
+  right: 0px;
+}
+figure img {
+  display: block;
+  margin: 0 auto;
+}
+ 
